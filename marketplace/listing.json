@@ -11,14 +11,14 @@
       "alt": "Factory Sim Auto Assembly Plant Package: the Fuuz package for the Automotive assembly plant (MQTT) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the Automotive assembly plant (MQTT) simulator, which is Part 1 (the Factory Sim Auto Assembly Plant listing) and runs in Docker on your own computer. It adds 1 device, 2 device subscriptions, 3 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the Automotive assembly plant (MQTT) simulator, which is Part 1 (the Factory Sim Auto Assembly Plant listing) and runs in Docker on your own computer. It adds 1 device, 4 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: a vehicle assembly plant feeding a UNS and Sparkplug B from its own broker. Use it for an OEM-style Unified Namespace with andon, line states and VINs.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "1 device, 2 device subscriptions, 3 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "1 device, 4 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim Auto Assembly Plant@1.1.2.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim Auto Assembly Plant@1.1.3.fuuz) into the same tenant.",
         "image": ""
       },
       {
